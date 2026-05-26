@@ -343,7 +343,7 @@ Run `python cloner.py <url>` first to generate the `cloned-site/` output.
 
 ## 📝 License
 
-MIT — use freely, modify liberally, clone responsibly.
+use freely, modify liberally, clone responsibly.
 
 ---
 
